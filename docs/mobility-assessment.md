@@ -16,7 +16,8 @@ Updated 2026-12-28 (Australia/Sydney). Self-report and historical prescription r
 5. Onset: only recently (exact date unknown). New bilateral position-dependent numbness should receive prompt GP assessment before further provocative stretches or mobility tests, despite resolution after release.
 6. Denies recent leg or foot weakness during everyday activities, including walking and climbing stairs (self-report; not a formal neurological examination).
 7. Average lower-back pain over the past week: 4/10, self-reported.
-8. Reports a combination of aggravating activities/positions (option G); individual triggers not yet specified. Follow-up: identify which of prolonged sitting, standing, forward bending, lifting children, lying/sleeping, or walking/running currently aggravate pain.
+8. Current aggravating factors: prolonged sitting, prolonged standing, bending forward, lifting children, and lying down or sleeping. Walking/running was not selected as an aggravating factor (not proof of relief).
+9. Next question: What currently relieves lower-back discomfort most?
 
 ## Relevant historical care
 - July 11 2025 — Scott Stringer, Back & Cervical program, original PhysiApp prescription PDF reviewed: knee rocks, cat and camel, bridge with pelvic tilt; each 2 sets of 10, 1-second hold. Historical dose, not a new prescription.
