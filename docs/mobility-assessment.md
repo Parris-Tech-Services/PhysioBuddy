@@ -10,8 +10,9 @@ Updated 2026-12-28 (Australia/Sydney). Self-report and historical prescription r
 
 ## Baseline
 1. Back symptoms: combination of pain qualities (specific components not yet clarified).
-2. Reports slight numbness in both feet during straight-leg forward-reaching yoga poses. Onset, duration, progression, weakness, symptoms outside poses and prior clinical assessment of this specific symptom unknown.
-3. Next question: Does sensation resolve immediately on leaving the stretch or linger? No provocative movement testing required to answer.
+2. Reports slight numbness in both feet during straight-leg forward-reaching yoga poses. Onset, progression, weakness, symptoms outside poses and prior clinical assessment of this specific symptom unknown.
+3. Reports numbness stops on leaving the forward stretch (response: 'Stops'); exact time to resolution not quantified. Position-dependent symptoms do not establish cause or exclude nerve involvement.
+4. Next question: Does foot numbness ever occur outside these stretches, such as during sitting, walking or lying down?
 
 ## Relevant historical care
 - July 11 2025 — Scott Stringer, Back & Cervical program, original PhysiApp prescription PDF reviewed: knee rocks, cat and camel, bridge with pelvic tilt; each 2 sets of 10, 1-second hold. Historical dose, not a new prescription.
