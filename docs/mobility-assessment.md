@@ -15,7 +15,8 @@ Updated 2026-12-28 (Australia/Sydney). Self-report and historical prescription r
 4. Denies foot numbness outside these stretches, including sitting, walking or lying down.
 5. Onset: only recently (exact date unknown). New bilateral position-dependent numbness should receive prompt GP assessment before further provocative stretches or mobility tests, despite resolution after release.
 6. Denies recent leg or foot weakness during everyday activities, including walking and climbing stairs (self-report; not a formal neurological examination).
-7. Next question: What is the typical lower-back pain intensity over the past week, on a 0–10 scale?
+7. Average lower-back pain over the past week: 4/10, self-reported.
+8. Next question: Which everyday activity or position most aggravates lower-back pain?
 
 ## Relevant historical care
 - July 11 2025 — Scott Stringer, Back & Cervical program, original PhysiApp prescription PDF reviewed: knee rocks, cat and camel, bridge with pelvic tilt; each 2 sets of 10, 1-second hold. Historical dose, not a new prescription.
