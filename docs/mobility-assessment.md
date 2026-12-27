@@ -19,7 +19,8 @@ Updated 2026-12-28 (Australia/Sydney). Self-report and historical prescription r
 8. Current aggravating factors: prolonged sitting, prolonged standing, bending forward, lifting children, and lying down or sleeping. Walking/running was not selected as an aggravating factor (not proof of relief).
 9. Current relieving factors: walking, gentle yoga/stretching, massage, heat/hot showers, and changing positions. Avoid stretching that reproduces numbness despite overall benefit from gentle movement.
 10. Reports no current impact of lower-back pain on sleep (option A). Previously selected lying down/sleeping as an aggravating position; this does not necessarily imply sleep disruption.
-11. Next question: Any new bladder/bowel control changes or numbness around the groin/saddle area?
+11. Responds 'Not really' to bladder/bowel/saddle symptom screen; reports increased urinary frequency noticed recently, with substantially increased water intake as a possible explanation. Retention, altered urinary sensation, incontinence and saddle symptoms not explicitly excluded. Given new bilateral stretch-associated foot numbness and urinary change, advised same-day in-person medical assessment; emergency department if no timely assessment or if retention, loss of control, saddle numbness or progressive weakness. Defer provocative testing.
+11a. Clarify whether urination otherwise feels normal, including sensation, flow and emptying.
 
 ## Relevant historical care
 - July 11 2025 — Scott Stringer, Back & Cervical program, original PhysiApp prescription PDF reviewed: knee rocks, cat and camel, bridge with pelvic tilt; each 2 sets of 10, 1-second hold. Historical dose, not a new prescription.
