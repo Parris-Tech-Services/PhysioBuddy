@@ -35,3 +35,6 @@ Sources: [existing prescription transcription](../js/data.js); Scott Stringer 20
 
 ## Safety and next assessment
 Avoid poses reproducing numbness. Prior in-person treatment does not establish that this symptom has been evaluated. Arrange prompt clinical review for bilateral foot numbness, especially if new or worsening; urgent assessment if persistent or progressive, emergency assessment for sudden weakness, saddle numbness or new bladder/bowel dysfunction. Defer provocative tests until reviewed. Previous exercise programmes must not be automatically merged or progressed. Continue one question at a time.
+
+## Assessment preferences and care burden (2026-12-28)
+Josh reports substantial appointment and financial fatigue after extensive healthcare this year and requests not to be repeatedly referred to GPs. Reuse previous clinical prescriptions and focus on practical symptom-tolerant activity; distinguish new neurological warning signs from chronic symptoms. Prior safety advice has been given; do not repeat it routinely. No clinical clearance is inferred. Continue non-provocative questionnaire; question 11a remains unanswered. No forced forward folds or symptom-provoking tests.
