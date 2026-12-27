@@ -1,0 +1,28 @@
+# Hip and lower-back mobility assessment
+Updated 2026-12-28 (Australia/Sydney). Self-report and historical prescription review, not a clinical examination or diagnosis. Josh explicitly permits public storage of his own clinical findings; no third-party health data or unnecessary identifiers included. Documentation only; do not automatically activate historical prescriptions.
+
+## Goals (provisional)
+1. Comfortable forward reach towards toes, without numbness.
+2. Comfortable cross-legged sitting for 10 minutes.
+3. Comfortable heels-down squat for 30 seconds if anatomy and symptoms permit.
+4. Improved everyday lower-back comfort.
+5. Comfortable floor transfers.
+
+## Baseline
+1. Back symptoms: combination of pain qualities (specific components not yet clarified).
+2. Reports slight numbness in both feet during straight-leg forward-reaching yoga poses. Onset, duration, progression, weakness, symptoms outside poses and prior clinical assessment of this specific symptom unknown.
+3. Next question: Does sensation resolve immediately on leaving the stretch or linger? No provocative movement testing required to answer.
+
+## Relevant historical care
+- July 11 2025 — Scott Stringer, Back & Cervical program, original PhysiApp prescription PDF reviewed: knee rocks, cat and camel, bridge with pelvic tilt; each 2 sets of 10, 1-second hold. Historical dose, not a new prescription.
+- March 17 2026 — John Robins, neck/headache programme; separate from lumbar goals.
+- March 31 2026 — John Robins, neck/back/upper-body programme: lumbar rotation/knee rolling 10 repetitions 1–3 times daily; total vs per side unclear. Wall stretch and doorway pectoral stretch also prescribed.
+- June 3 2026 — John Robins, neck/lumbar programme: knee rolling, rocking movements (technique unspecified), child's pose (dose unspecified), prone lumbar extension 10 repetitions daily within comfortable range. Gradual progression; stop if significant pain.
+- October 22 and 27 2026 — original patient summary PDFs reviewed: acute cervical torticollis, temporary cervical exercise plan; not a current lumbar prescription.
+- December 8 2026 — Activate Physiotherapy booking and invoice located; lower-right back pain reported in previous chat. Clinical examination note not located.
+- Historical personal research summary describes recurrent lower-back pain over 10 years, historical pain around 4/10, intermittent sharp pain and self-reported SIJ sprains. Prior manual therapies/exercises offered temporary relief. These are history, not confirmed diagnoses or present-day ratings.
+
+Sources: [existing prescription transcription](../js/data.js); Scott Stringer 2025-07-11 PhysiApp PDF and John Robins 2026-10-22/27 patient summaries retrieved from personal Gmail; September 2026 combined research PDF, section 38 (secondary personal history). Original March/June PDFs and GP lumbar examination/imaging not independently recovered; no documented clearance for bilateral foot numbness found.
+
+## Safety and next assessment
+Avoid poses reproducing numbness. Prior in-person treatment does not establish that this symptom has been evaluated. Arrange prompt clinical review for bilateral foot numbness, especially if new or worsening; urgent assessment if persistent or progressive, emergency assessment for sudden weakness, saddle numbness or new bladder/bowel dysfunction. Defer provocative tests until reviewed. Previous exercise programmes must not be automatically merged or progressed. Continue one question at a time.
