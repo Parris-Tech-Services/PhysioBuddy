@@ -42,3 +42,7 @@ Avoid poses reproducing numbness. Prior in-person treatment does not establish t
 
 ## Assessment preferences and care burden (2026-12-28)
 Josh reports substantial appointment and financial fatigue after extensive healthcare this year and requests not to be repeatedly referred to GPs. Reuse previous clinical prescriptions and focus on practical symptom-tolerant activity; distinguish new neurological warning signs from chronic symptoms. Prior safety advice has been given; do not repeat it routinely. No clinical clearance is inferred. Continue non-provocative questionnaire; question 11a remains unanswered. No forced forward folds or symptom-provoking tests.
+
+## Photo-based observations (2026-12-28)
+1. Standing, oblique side view: head appears slightly forward and upper-back/shoulder contour somewhat rounded. Low camera angle, loose clothing and cropped lower legs/feet limit interpretation. Pelvic tilt, lumbar curvature and lower-limb alignment cannot be reliably assessed. No diagnosis or causal inference. Photograph itself not uploaded to repository.
+2. Next: ordinary comfortable chair sitting, feet supported, side view at seated hip height; do not force posture, hold painful positions or reproduce numbness. This is observation of ordinary posture, not provocative range testing.
